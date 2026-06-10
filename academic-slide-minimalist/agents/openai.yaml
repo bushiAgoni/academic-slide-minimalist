@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Slide Minimalist"
+  short_description: "Build rigorous academic and defense-ready slide decks"
+  default_prompt: "Use $academic-slide-minimalist to create a source-grounded academic presentation from my papers and reference materials."

@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+outputs/
+preview/
+rendered/
+
